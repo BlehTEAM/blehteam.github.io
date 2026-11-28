@@ -1,0 +1,37 @@
+@font-face {
+  font-family: 'MainFont';
+  src: url('8bitOperatorPlus-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  background-color: #000000;
+  overflow: hidden;
+  font-family: 'MainFont', monospace;
+}
+
+.center-image {
+  max-width: 500px;
+  object-fit: contain;
+}
+
+.wip-text {
+  color: #ffffff;
+  font-family: 'MainFont', monospace;
+  font-size: 2rem;
+
+}
